@@ -6,6 +6,3 @@ public/*.map
 # Directories
 dist
 node_modules
-
-# Local Netlify folder
-.netlify

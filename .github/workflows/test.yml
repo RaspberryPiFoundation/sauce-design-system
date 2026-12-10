@@ -1,0 +1,26 @@
+name: Test
+
+on:
+  push:
+    branches: [main, next]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .tool-versions
+          cache: npm
+
+      - run: npm ci
+
+      - name: Run Sass unit tests
+        run: npm run test:ci
+
+      # Catches toolchain breakage (e.g. Fractal) that the unit tests don't exercise
+      - name: Build
+        run: npm run build

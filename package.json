@@ -38,7 +38,7 @@
     "@babel/core": "7.14.6",
     "@babel/eslint-parser": "7.14.7",
     "@babel/preset-env": "7.14.7",
-    "@frctl/fractal": "1.5.8",
+    "@frctl/fractal": "1.5.15",
     "@frctl/nunjucks": "2.0.11",
     "cssnano": "5.0.6",
     "eslint": "7.29.0",
@@ -77,5 +77,8 @@
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"
+  },
+  "overrides": {
+    "source-map@^0.7.0": "0.7.4"
   }
 }
