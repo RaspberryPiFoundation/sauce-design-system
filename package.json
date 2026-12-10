@@ -34,7 +34,10 @@
     "test": "jest --notify --runInBand --watchAll --no-cache",
     "test:ci": "jest --runInBand"
   },
-  "dependencies": {
+  "peerDependencies": {
+    "modern-css-reset": "1.4.0"
+  },
+  "devDependencies": {
     "@babel/core": "7.29.17",
     "@babel/eslint-parser": "7.29.17",
     "@babel/preset-env": "7.29.17",
@@ -71,9 +74,6 @@
   "engines": {
     "node": ">=14.0.0",
     "npm": ">=7.0.0"
-  },
-  "peerDependencies": {
-    "modern-css-reset": "1.4.0"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"
