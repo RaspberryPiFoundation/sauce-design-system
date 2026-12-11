@@ -1,6 +1,6 @@
 # Sauce Design System
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/8723785b-6844-46a8-9440-879166a8de22/deploy-status)](https://app.netlify.com/sites/sauce-design-system/deploys)
+[![Test](https://github.com/RaspberryPiFoundation/sauce-design-system/actions/workflows/test.yml/badge.svg)](https://github.com/RaspberryPiFoundation/sauce-design-system/actions/workflows/test.yml)
 
 https://sauce.raspberrypi.org/
 
@@ -14,8 +14,7 @@ This site uses [Fractal](https://fractal.build) to create a documentation site f
 
 ### Requirements
 
-- [NodeJS](https://nodejs.org/) - any [supported LTS version](https://github.com/nodejs/Release)
-- [Netlify CLI](https://docs.netlify.com/cli/get-started/#installation) - be sure to `netlify login` after installation
+- [NodeJS](https://nodejs.org/) - the version in `.tool-versions` (e.g. via [asdf](https://asdf-vm.com/))
 
 ### Setup instructions
 
@@ -34,7 +33,7 @@ If VS Code does **not** ask if you would like to install the extensions, open th
 ### Running the development environment
 
 ```sh
-netlify dev
+npm start
 ```
 
 This will start the development server running at http://localhost:31415/
